@@ -6,6 +6,7 @@ import imagingDemo from '../assets/audio/imaging-demo.mp3';
 import ivrDemo from '../assets/audio/ivr-telephony.mp3';
 import oldManDemo from '../assets/audio/old-man.mp3';
 import charactersDemo from '../assets/audio/characters.mp3';
+import christmasNativity from '../assets/audio/christmas-nativity.mp3';
 
 export const siteConfig = {
   name: 'Paul Seager',
@@ -61,6 +62,16 @@ export const audioDemos = [
     src: commercialDemo,
   },
   {
+    id: 'characters',
+    title: 'Characters',
+    src: charactersDemo,
+  },
+  {
+    id: 'christmas-nativity',
+    title: 'Christmas Nativity',
+    src: christmasNativity,
+  },
+  {
     id: 'imaging',
     title: 'Imaging Demo',
     src: imagingDemo,
@@ -74,11 +85,6 @@ export const audioDemos = [
     id: 'ivr',
     title: 'IVR & Telephony',
     src: ivrDemo,
-  },
-  {
-    id: 'characters',
-    title: 'Characters',
-    src: charactersDemo,
   },
   {
     id: 'old-man',
