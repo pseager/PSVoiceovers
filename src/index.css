@@ -385,6 +385,15 @@ h6 {
   gap: 1rem;
 }
 
+/* When the last row holds a single demo card, center it under the row above. */
+@media (min-width: 641px) {
+  .demos__grid > :last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc((100% - 1rem) / 2);
+  }
+}
+
 .demo-card {
   padding: 1.1rem 1.15rem 1rem;
   border: 1px solid rgba(255, 255, 255, 0.08);
