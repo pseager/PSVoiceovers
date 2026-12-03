@@ -45,6 +45,20 @@
     <meta name="twitter:image" content="https://psvoiceovers.com/og-image.jpg" />
 
     <title>Paul Seager — Utah Voice Over Artist | Commercials, Imaging, Promo & Narration</title>
+    <style>
+      /* Pre-React snapshot: match the site theme so the page doesn't flash white while the app loads. React replaces this content on mount. */
+      .seo-snapshot {
+        background: linear-gradient(135deg, #161717 0%, #164b72 55%, #283e53 100%);
+        color: #ffffff;
+        font-family: 'Open Sans', sans-serif;
+        line-height: 1.65;
+        padding: 2rem 1.25rem;
+        min-height: 100vh;
+      }
+      .seo-snapshot a {
+        color: #e7c16f;
+      }
+    </style>
   </head>
   <body>
     <!--
@@ -53,6 +67,7 @@
       Keep this in sync with src/data/siteData.js when copy changes.
     -->
     <div id="root">
+      <div class="seo-snapshot">
       <header>
         <p>PS Voiceovers — Paul Seager, Voice Talent · 801-683-7175 · paul@psvoiceovers.com</p>
         <nav>
@@ -183,6 +198,7 @@
       <footer>
         <p>©2026 psvoiceovers.com — PS Voiceovers LLC, South Jordan, Utah</p>
       </footer>
+      </div>
     </div>
   </body>
 </html>
